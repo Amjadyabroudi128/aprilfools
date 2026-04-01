@@ -58,8 +58,7 @@ class _BrokenVolumeSliderState extends State<BrokenVolumeSlider> {
               onChanged: (newValue) {
                 setState(() {
                   value = random.nextDouble(); // jumps randomly
-                  currentLabel =
-                  funnyLabels[random.nextInt(funnyLabels.length)];
+                  currentLabel = funnyLabels[random.nextInt(funnyLabels.length)];
                 });
               },
             ),
