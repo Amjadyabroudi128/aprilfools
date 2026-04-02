@@ -19,11 +19,13 @@ class BrokenVolumeApp extends StatelessWidget {
 }
 
 class BrokenVolumeSlider extends StatefulWidget {
+  const BrokenVolumeSlider({super.key});
+
   @override
-  _BrokenVolumeSliderState createState() => _BrokenVolumeSliderState();
+  BrokenVolumeSliderState createState() => BrokenVolumeSliderState();
 }
 
-class _BrokenVolumeSliderState extends State<BrokenVolumeSlider> {
+class BrokenVolumeSliderState extends State<BrokenVolumeSlider> {
   double value = 0.5;
   final random = Random();
 
@@ -51,7 +53,7 @@ class _BrokenVolumeSliderState extends State<BrokenVolumeSlider> {
       ),
       body: Center(
         child: Column(
-          mainAxisSize: MainAxisSize.min,
+          mainAxisSize: .min,
           children: [
             Slider(
               value: value,
