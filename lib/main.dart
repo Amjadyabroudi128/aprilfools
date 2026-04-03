@@ -1,5 +1,6 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
+import 'package:foolsday/styles.dart';
 
 void main() {
   runApp(const BrokenVolumeApp());
@@ -67,7 +68,7 @@ class BrokenVolumeSliderState extends State<BrokenVolumeSlider> {
             const SizedBox(height: 20),
             Text(
               "Volume set to: $currentLabel",
-              style: const TextStyle(fontSize: 20),
+              style: MyStyles.volume
             ),
           ],
         ),
